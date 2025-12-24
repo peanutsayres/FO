@@ -1,0 +1,1956 @@
+**MASTER TRADING PLAN v2.0**
+**AI Infrastructure Cycle Trade: Pilot-to-Scale Framework**
+
+*Reality-First Capital Allocation | Discipline Over Returns | Relationships Protected by Process*
+
+---
+
+# DOCUMENT STRUCTURE
+
+This Master Plan is organized into three integrated documents:
+
+1. **Core Trading Strategy** (This Document) - The operational playbook
+2. **Pilot-to-Scale Roadmap** - Sequencing external capital and talent
+3. **Appendices & Templates** - Tracking tools and reference materials
+
+---
+
+## PART I: CORE STRATEGY
+
+### I. GOVERNING LAW (Absolute, Unchanged)
+
+> **Reality allocates capital.**
+> **Assumptions rent optionality.**
+> **Talent sharpens perception — never authority.**
+> **Discipline protects relationships.**
+
+No exception to this hierarchy is permitted.
+
+---
+
+### II. PURPOSE OF THE SYSTEM
+
+**This system exists to:**
+- Preserve capital across regime transitions
+- Adapt faster than narratives collapse
+- Avoid ruin, leverage, and ego traps
+- Compound trust alongside returns
+- Generate repeatable process, not lucky outcomes
+
+**This is NOT designed to:**
+- Maximize short-term returns
+- Beat benchmarks annually
+- Impress strangers or attract AUM
+- Scale rapidly without proving discipline
+- Chase momentum or narrative trades
+
+**Classification:** Family-office-style capital discipline, not a product.
+
+---
+
+### III. INVESTMENT THESIS
+
+#### Core Belief
+
+AI infrastructure (semiconductors, memory/storage, datacenters, power) has one final melt-up driven by:
+- Hyperscaler capex commitments ($100B+ annually)
+- Narrative momentum around AI transformation
+- Supply chain acceleration (chips, power, construction)
+
+Followed by structural correction when:
+- Enterprise AI adoption stalls due to **fundamental reliability limitations** (inconsistent outputs, inability to be "keeper of record")
+- Capex-to-revenue conversion fails to materialize
+- Overcapacity emerges in memory, storage, datacenter infrastructure
+- Credit tightens as "AI revenue" disappoints expectations
+
+#### Historical Parallels
+- **Railroads (1840s-1870s):** Infrastructure buildout enriched suppliers (steel, coal) but overexpansion led to bankruptcies
+- **Dot-com (1995-2000):** Telecom fiber boom created stranded assets when traffic projections missed
+- **Current AI Cycle (2023-2025):** Similar pattern—infrastructure precedes sustainable demand
+
+#### Thesis Conviction Level
+**Medium-High (70%)** - Enough to allocate capital, not enough to bet everything.
+
+If wrong: Position sizing and failure tests limit damage to 15-25% of capital.
+
+---
+
+### IV. CAPITAL STRUCTURE
+
+#### Pilot Phase Allocation ($60,000 Initial)
+
+**Safe Assets: $45,000 (75%)**
+- **Vehicle:** SGOV (iShares 0-3 Month Treasury Bond ETF) or direct T-Bills
+- **Purpose:** Capital preservation, liquidity, income (~4.3-4.7% yield as of Dec 2024)
+- **Rule:** Never falls below 60% of total capital under any circumstances
+
+**Risk Capital: $15,000 (25%)**
+
+**Phase 1 (Melt-Up Capture) - $15,000:**
+
+*Covered Call Positions: $12,700 (21.2%)*
+- **$8,500 → MU (Micron Technology)** - Memory/DRAM exposure
+  - ~110-115 shares at ~$75-80 entry
+  - Primary thesis vehicle (highest correlation)
+  
+- **$2,700 → WDC (Western Digital)** - HDD/NAND exposure  
+  - ~50-55 shares at ~$50-60 entry
+  - Storage sector diversification
+  
+- **$1,500 → NEE (NextEra Energy)** - Power infrastructure
+  - ~18-20 shares at ~$75-80 entry
+  - Captures datacenter power demand narrative
+  - *Optional: Add only if options liquidity acceptable (see Pre-Deployment Checklist)*
+
+*Uncovered Call Position: $1,800-3,000 (3-5% dynamic)*
+- **Base allocation: $1,800 (3%)**
+- **Maximum allocation: $3,000 (5%)** - only if ALL conditions met:
+  - NVDA 30-day implied volatility < 1-year median
+  - VIX < 20
+  - SOX (Semiconductor Index) above 200-day moving average
+  - Automatically reverts to 3% if any condition breaks
+
+- **Vehicle:** NVDA 3-6 month call options
+- **Strike:** 10-15% out-of-the-money
+- **Position Size:** 1-2 contracts depending on premium
+- **Expected Outcome:** Total loss accepted OR 3-5x return
+- **Management:** Set and forget, review quarterly only
+
+**Remainder: $500-1,500** - Temporary cash for adjustments, flows back to SGOV
+
+---
+
+#### Position Sizing Rationale
+
+**Why these allocations:**
+- **75% safe assets:** Survives any scenario, preserves optionality
+- **MU 14%:** Core semiconductor/memory thesis, highest liquidity
+- **WDC 4.5%:** Storage diversification, lower correlation to DRAM cycles
+- **NEE 2.5%:** Power infrastructure tail risk, tests energy correlation hypothesis
+- **NVDA calls 3-5%:** Asymmetric upside on melt-up, expected total loss acceptable
+
+**Concentration Limits (Hard Caps):**
+- No single stock position >20% of total capital
+- No single sector >60% of risk capital
+- No single put position (Phase 2) >8% of capital
+- Memory/storage sector currently at ~19% (acceptable, <60% limit)
+
+---
+
+### V. PHASE 1: MELT-UP CAPTURE (Current Phase)
+
+#### Objectives
+
+1. Participate in terminal AI infrastructure rally
+2. Generate monthly premium income (2-3% of position value)
+3. Lower cost basis through premium accumulation
+4. Maintain maximum liquidity for rapid Phase 2 transition
+5. Test covered call execution mechanics (pilot learning)
+
+---
+
+#### Covered Call Strategy
+
+**Mechanics:**
+
+**Timeframe:** 30-45 Days to Expiration (DTE)
+- Sweet spot for theta decay vs gamma risk
+- Monthly expiration cycle preferred
+- Sell after previous expiry (3rd Friday typically)
+
+**Strike Selection:** 5-10% Out of The Money (OTM)
+- Calculated from current price at time of sale
+- Allows stock appreciation participation
+- Balances premium vs assignment probability
+
+**Target Premium:** 2-3% of position value per month
+- MU position: $170-255/month (~$8,500 × 2-3%)
+- WDC position: $54-81/month (~$2,700 × 2-3%)
+- NEE position: $30-45/month (~$1,500 × 2-3%)
+- **Total target: $254-381/month**
+
+**Annual Premium Projection:**
+- Conservative (2% avg): ~$3,000/year
+- Moderate (2.5% avg): ~$3,800/year  
+- Optimistic (3% avg): ~$4,600/year
+
+---
+
+#### Roll/Assignment Decision Framework
+
+**When stock approaches strike (within $0.50) with >7 DTE:**
+
+**Option A: Roll Up and Out**
+- If bullish on continued melt-up
+- Can collect additional premium on roll
+- Maintains position for Phase 2 rotation
+
+**Option B: Accept Assignment**
+- If near signal trigger point
+- Captures profit, simplifies Phase 2 transition
+- Avoids early assignment complications
+
+**Never roll down** - This defends cost basis and violates upside participation principle
+
+**If premium <1.5% for next cycle:**
+- Hold shares without selling calls
+- Reassess at next monthly cycle
+- May indicate volatility collapse (potential signal)
+
+---
+
+#### Uncovered Call Position Management
+
+**NVDA Call Specifications:**
+- **Expiry:** June-September 2025 (3-6 months)
+- **Strike:** Current price + 10-15%
+  - Example: If NVDA at $140, target $154-161 strike
+- **Greeks targets:**
+  - Delta: 0.30-0.40 (roughly 30-40% probability ITM)
+  - Theta: Minimize (longer-dated = less daily decay)
+  - Vega: Accept high vega (volatility exposure is part of thesis)
+
+**Position Sizing:**
+- Base case (3% = $1,800): 1-2 contracts depending on premium
+- Expanded case (5% = $3,000): 2-3 contracts maximum
+- Never add to losing position (no averaging down)
+
+**Management Rules:**
+- **Set and forget** - No intra-quarter adjustments
+- **Quarterly review only** - Resist daily price checking
+- **Exit criteria:**
+  - Up 200%+: Sell half, let remainder run
+  - Down 75%+: Accept loss, let expire unless Phase 2 triggers early
+  - Phase 2 activation: Close immediately (ITM) or let expire (OTM)
+
+**Expected Outcomes Distribution:**
+- 60% probability: Expire worthless (-100% loss = -$1,800 to -$3,000)
+- 25% probability: Modest profit (20-50% gain = +$360 to +$1,500)
+- 10% probability: Strong profit (100-200% gain = +$1,800 to +$6,000)
+- 5% probability: Home run (300%+ gain = +$5,400+)
+
+**This is an asymmetric bet with negative expected frequency but acceptable risk/reward.**
+
+---
+
+#### Premium Reinvestment Protocol
+
+**All collected premium flows to:**
+- SGOV (safe assets) **immediately** upon settlement (T+1)
+- Never reinvested into additional risk positions
+- Builds "ammunition" for Phase 2 puts deployment
+- Compounds at risk-free rate while waiting
+
+**Tracking:**
+- Monthly tally of premium collected
+- Cumulative total tracked in spreadsheet
+- Reconcile against brokerage statements quarterly
+
+**6-Month Premium Accumulation Forecast:**
+| Scenario | Monthly Avg | 6-Month Total |
+|----------|-------------|---------------|
+| Conservative | $250 | $1,500 |
+| Moderate | $320 | $1,920 |
+| Optimistic | $400 | $2,400 |
+
+**This premium becomes Phase 2 buying power.**
+
+---
+
+### VI. SIGNAL FRAMEWORK (Phase Transition Triggers)
+
+#### Signal Philosophy
+
+Signals are **objective, falsifiable, and multi-categorical**.
+
+**Phase 2 activates when:**
+- ≥2 signals are active simultaneously
+- At least one is a Slow-Burn signal (fundamental deterioration)
+- Signals span ≥2 different categories
+- Must include: (1) Fundamental/Capex/Adoption AND (2) Technical/Credit/Pricing/Power
+
+**This prevents:**
+- Pure technical whipsaws (needs fundamental confirmation)
+- Ignoring technical reality (needs price confirmation)
+- Single-factor false triggers
+
+---
+
+#### Signal Categories & Persistence Requirements
+
+**Fast-Moving Signals (14-21 day persistence required):**
+- Technical breakdowns
+- Credit spread widening
+- Spot pricing declines (DRAM/NAND)
+- Volatility spikes
+
+**Slow-Burn Signals (30+ day persistence required):**
+- Capex strain metrics
+- Margin deterioration
+- Adoption/monetization gaps
+- Regulatory/policy shifts
+
+**A signal is "Active" only after meeting its persistence threshold.**
+
+---
+
+#### Detailed Signal Definitions
+
+**CATEGORY 1: Earnings & Fundamental Deterioration**
+
+**Signal 1.1 - Memory Manufacturer Margin Compression**
+- **Monitor:** MU and WDC quarterly earnings (gross margin %)
+- **Active When:** Either company reports gross margin decline >200 basis points YoY
+- **Persistence:** Must occur for 2 consecutive quarters (Slow-Burn)
+- **Data Source:** Company 10-Q filings, earnings transcripts
+- **Why it matters:** Margin pressure indicates pricing power loss or cost inflation—precursor to capex cuts
+
+**Signal 1.2 - Revenue Guidance Cuts**
+- **Monitor:** MU, WDC, NVDA, AMD quarterly guidance
+- **Active When:** Any 2+ companies lower revenue guidance >5% from prior quarter
+- **Persistence:** 30 days (Slow-Burn)
+- **Why it matters:** Guidance cuts signal demand weakness before it shows in actual results
+
+**Signal 1.3 - Inventory Builds (DRAM/NAND)**
+- **Monitor:** Days of inventory outstanding (DIO) for MU, WDC
+- **Active When:** DIO increases >15% YoY for either company
+- **Persistence:** 2 consecutive quarters (Slow-Burn)
+- **Data Source:** Balance sheet analysis
+- **Why it matters:** Inventory builds indicate demand shortfall vs production
+
+**Signal 1.4 - Major AI Company Earnings Misses**
+- **Monitor:** MSFT, GOOGL, META, AMZN quarterly earnings
+- **Active When:** 2+ companies miss revenue estimates AND cite AI-related disappointment
+- **Persistence:** 30 days (Slow-Burn)
+- **Why it matters:** These are primary AI infrastructure buyers—their weakness cascades
+
+**Signal 1.5 - Enterprise AI Customer Cancellations**
+- **Monitor:** News flow, earnings call mentions
+- **Active When:** ≥2 major enterprise AI customer cancellations go public (>$10M ARR each)
+- **Persistence:** 30 days (Slow-Burn)
+- **Examples:** "Salesforce pulls back on Einstein spend," "Healthcare system cancels AI deployment"
+- **Why it matters:** Enterprise adoption failure is thesis core—this is direct evidence
+
+---
+
+**CATEGORY 2: Technical Breakdown**
+
+**Signal 2.1 - MU 200-Day Moving Average Break**
+- **Monitor:** MU daily close vs 200-day MA
+- **Active When:** MU closes below 200-day MA with volume >1.5x 20-day average
+- **Persistence:** 3 consecutive days below (Fast-Moving, 14-21 days total)
+- **Why it matters:** MU is core holding—technical breakdown suggests institutional selling
+
+**Signal 2.2 - SOX Index Trend Reversal**
+- **Monitor:** Philadelphia Semiconductor Index (SOX)
+- **Active When:** SOX forms lower highs AND lower lows over 30-day period
+- **Persistence:** Pattern sustained 21 days (Fast-Moving)
+- **Data Source:** TradingView, Bloomberg
+- **Why it matters:** Sector-wide weakness, not idiosyncratic to holdings
+
+**Signal 2.3 - Datacenter REIT Technical Breakdown**
+- **Monitor:** DLR (Digital Realty) and EQIX (Equinix) price action
+- **Active When:** Both break below 200-day MA with volume confirmation
+- **Persistence:** 14 days (Fast-Moving)
+- **Why it matters:** REITs are infrastructure owners—price breaks suggest oversupply fears
+
+**Signal 2.4 - VIX Sustained Elevation**
+- **Monitor:** CBOE Volatility Index (VIX)
+- **Active When:** VIX sustained >25 for 2+ weeks
+- **Persistence:** 14 days (Fast-Moving)
+- **Why it matters:** Fear gauge—elevated VIX suggests systemic concern
+
+---
+
+**CATEGORY 3: Credit & Macro Indicators**
+
+**Signal 3.1 - Investment-Grade Credit Spread Widening**
+- **Monitor:** ICE BofA US Corporate Index Option-Adjusted Spread
+- **Active When:** Spreads widen >50 basis points from 6-month lows
+- **Persistence:** 21 days (Fast-Moving)
+- **Data Source:** FRED (Federal Reserve Economic Data)
+- **Why it matters:** Credit markets often lead equity—widening = risk-off
+
+**Signal 3.2 - High-Yield Credit Spread Widening**
+- **Monitor:** ICE BofA US High Yield Index OAS
+- **Active When:** Spreads widen >100 basis points from 6-month lows
+- **Persistence:** 21 days (Fast-Moving)
+- **Why it matters:** High-yield = speculative borrowers (including many AI startups)
+
+**Signal 3.3 - Fed Cuts But Equities Sell Off**
+- **Monitor:** Fed Funds Rate changes vs SPY performance
+- **Active When:** Fed cuts rates 25-50bps AND SPY declines >5% in following 30 days
+- **Persistence:** 30 days (Slow-Burn)
+- **Why it matters:** "Cuts as capitulation" not "cuts as stimulus"—recessionary signal
+
+**Signal 3.4 - Treasury Yield Curve Steepening**
+- **Monitor:** 10Y-2Y Treasury spread
+- **Active When:** Spread steepens >75bps in 60 days (from inversion or flat)
+- **Persistence:** 30 days (Slow-Burn)
+- **Why it matters:** Rapid steepening often precedes/accompanies recession
+
+---
+
+**CATEGORY 4: Datacenter/Capex Signals**
+
+**Signal 4.1 - Hyperscaler Capex Strain** *(NEW - Quantified)*
+- **Monitor:** MSFT, AMZN, GOOGL, META quarterly financials
+- **Active When:** 2+ companies meet EITHER condition:
+  - **Capex Strain:** Capex ≥30% of revenue AND operating margin flat or declining YoY
+  - **Acceleration Mismatch:** Capex YoY growth exceeds Revenue YoY growth by >20 percentage points
+- **Persistence:** 2 consecutive quarters (Slow-Burn)
+- **Data Source:** Company 10-Q filings
+- **Why it matters:** Detects overbuild BEFORE headline "capex cuts" appear
+- **Example:** If MSFT has Capex at 35% of revenue but operating margin drops from 42% to 40%, signal activates
+
+**Signal 4.2 - Hyperscaler Capex Guidance Cuts**
+- **Monitor:** Forward capex guidance from MSFT, AMZN, GOOGL, META
+- **Active When:** 2+ companies lower FY capex guidance >10%
+- **Persistence:** 30 days (Slow-Burn)
+- **Why it matters:** Direct reduction in AI infrastructure spend
+
+**Signal 4.3 - Datacenter Utilization Disappointment**
+- **Monitor:** DLR, EQIX earnings calls—occupancy rates, pre-leasing metrics
+- **Active When:** Utilization growth decelerates >500bps QoQ OR occupancy <85%
+- **Persistence:** 2 consecutive quarters (Slow-Burn)
+- **Why it matters:** Overbuilt capacity relative to demand
+
+**Signal 4.4 - DRAM Spot Price Decline** *(NEW - Quantified)*
+- **Monitor:** DRAMeXchange or TrendForce DRAM spot pricing (DDR4/DDR5)
+- **Maintain:** Rolling 90-day high for DRAM prices
+- **Active When:** DRAM spot price declines >15% from 90-day high
+- **Severe Signal (counts as 2):** DRAM declines >25% from 90-day high
+- **Persistence:** 21 days (Fast-Moving)
+- **Data Source:** DRAMeXchange weekly updates
+- **Why it matters:** Spot pricing leads contract pricing—early indicator of demand weakness
+
+**Signal 4.5 - NAND Spot Price Decline** *(NEW - Quantified)*
+- **Monitor:** DRAMeXchange or TrendForce NAND flash spot pricing
+- **Maintain:** Rolling 90-day high for NAND prices
+- **Active When:** NAND spot price declines >15% from 90-day high
+- **Severe Signal (counts as 2):** Both DRAM AND NAND decline >15% simultaneously
+- **Persistence:** 21 days (Fast-Moving)
+- **Why it matters:** Storage demand correlates with datacenter buildout
+
+---
+
+**CATEGORY 5: Public Confidence & Adoption Cracks**
+
+**Signal 5.1 - High-Profile AI Product Failures**
+- **Monitor:** Mainstream news (WSJ, NYT, Bloomberg), tech press
+- **Active When:** ≥2 major AI product failures make national headlines (30-day window)
+- **Examples:** "AI chatbot gives dangerous medical advice," "Autonomous system causes accident," "Enterprise AI rollback due to errors"
+- **Persistence:** 30 days (Slow-Burn)
+- **Why it matters:** Public failures erode enterprise confidence, slow adoption
+
+**Signal 5.2 - Analyst Downgrade Cluster**
+- **Monitor:** Sell-side research on NVDA, MU, WDC, hyperscalers
+- **Active When:** ≥3 major firms (GS, MS, JPM, etc.) downgrade with "demand concerns" cited
+- **Persistence:** 30 days (Slow-Burn)
+- **Why it matters:** Analysts aggregate corporate guidance—cluster suggests coordinated weakness
+
+**Signal 5.3 - Regulatory Actions Against AI**
+- **Monitor:** EU AI Act enforcement, US executive orders, state-level bans
+- **Active When:** Major regulatory restriction on AI deployment (affects >$1B in spending)
+- **Persistence:** 30 days (Slow-Burn)
+- **Examples:** "California bans AI in healthcare," "EU requires human oversight for all AI decisions"
+- **Why it matters:** Regulation slows adoption, increases costs
+
+---
+
+**CATEGORY 6: Power Infrastructure** *(NEW - Energy-Specific)*
+
+**Signal 6.1 - Datacenter Power Utilization Miss** *(NEW)*
+- **Monitor:** Utility earnings calls (NEE, DUK, SO), datacenter power consumption reports
+- **Active When:** Datacenter capacity utilization <70% despite new power infrastructure online
+- **OR:** Utilities report AI-related demand shortfall >15% vs prior quarter projections
+- **Persistence:** 2 consecutive quarters (Slow-Burn)
+- **Data Source:** Utility investor presentations, trade publications (DatacenterDynamics)
+- **Why it matters:** Power was built assuming high utilization—shortfall = stranded assets
+
+**Signal 6.2 - Power Infrastructure Capex Cuts** *(NEW)*
+- **Monitor:** NEE, DUK, SO capex guidance specific to datacenter/AI projects
+- **Active When:** ≥2 utilities lower datacenter-related capex guidance >10%
+- **Persistence:** 30 days (Slow-Burn)
+- **Why it matters:** Utilities cutting spend = demand expectations declining
+
+**Signal 6.3 - Power Constraint Narrative Shift** *(NEW - Qualitative)*
+- **Monitor:** Hyperscaler earnings call transcripts (MSFT, AMZN, GOOGL, META)
+- **Active When:** References to "power availability," "grid constraints," "energy limitations" decrease >50% QoQ
+- **OR:** Shift from "constrained by power" to "abundant power, weak demand" language
+- **Persistence:** 2 consecutive quarters (Slow-Burn)
+- **Why it matters:** Narrative shift from supply-constrained to demand-weak
+
+---
+
+**CATEGORY 7: Construction Leading Indicator** *(NEW - Advisory Only)*
+
+**Signal 7.1 - Datacenter Construction Project Declines** *(NEW)*
+- **Monitor:** Dodge Data Analytics (datacenter project starts), CBRE datacenter pipeline reports
+- **Active When:** New datacenter project starts decline >20% QoQ
+- **OR:** Major project cancellations announced (aggregate >$1B value in single quarter)
+- **Persistence:** 30 days (Fast-Moving)
+- **Classification:** **Early Warning Signal** (cannot trigger Phase 2 alone)
+- **Use:** Elevates other Slow-Burn signals from "watch" to "active" status
+- **Why it matters:** Construction leads chip/memory orders by 6-12 months
+
+**Signal 7.2 - Construction Employment Decline** *(NEW)*
+- **Monitor:** BLS employment data for datacenter construction hubs (Northern VA, Phoenix, Dallas)
+- **Active When:** Construction employment in these metros declines >5% QoQ
+- **Persistence:** 60 days (Slow-Burn)
+- **Classification:** **Early Warning Signal**
+- **Why it matters:** Job losses suggest project slowdown before public announcements
+
+---
+
+#### Signal Monitoring Cadence
+
+**Weekly (15 minutes, Sundays):**
+- Price action review (200-day MA status, volume)
+- News scan for major announcements (earnings, cancellations, failures)
+- VIX check, credit spread spot check
+- **No action taken** - observation only
+- Update signal tracker spreadsheet (Active/Inactive/Emerging status)
+
+**Monthly (After 3rd Friday options expiry):**
+- Review full signal checklist (all 20+ signals)
+- Document which signals triggered or resolved
+- Decide: Roll covered calls or prepare for rotation?
+- Check: Are 2+ signals active spanning ≥2 categories?
+- **Action:** Sell next month's covered calls (if Phase 1 continuing)
+
+**Quarterly (Formal Review - Jan/Apr/Jul/Oct 1st):**
+- Count active signals by category
+- Evaluate persistence (have signals sustained required timeframes?)
+- **Decision Point:** Continue Phase 1 OR Activate Phase 2
+- Review failure tests (see Section VIII)
+- Update Master Plan if clarifications needed (NOT strategy changes)
+- Document decision rationale in quarterly report
+
+---
+
+#### Phase 2 Activation Decision Rule
+
+**Phase 2 activates when ALL conditions met:**
+
+1. **≥2 signals Active** (met persistence requirements)
+
+2. **At least 1 Slow-Burn signal** (fundamental deterioration, not just technical)
+
+3. **Multi-category span:**
+   - Must include signals from ≥2 different categories
+   - Required combination: At least ONE from (Category 1, 4, 5, 6, 7) AND at least ONE from (Category 2, 3, 4)
+   - Translation: Need both fundamental weakness AND price/credit confirmation
+
+4. **Persistence confirmed:**
+   - Fast-Moving signals active for 14-21+ days
+   - Slow-Burn signals active for 30+ days (or 2 consecutive quarters for earnings-based)
+
+**Example Triggering Scenarios:**
+
+**Scenario A (Fundamental + Technical):**
+- Signal 1.2 Active: 2+ companies cut guidance (Slow-Burn, 30 days)
+- Signal 4.4 Active: DRAM prices down 18% from 90-day high (Fast-Moving, 21 days)
+- Signal 2.1 Active: MU below 200-day MA (Fast-Moving, 14 days)
+- **Result:** 3 signals, spans Categories 1, 4, 2 → **ACTIVATE PHASE 2**
+
+**Scenario B (Capex Strain + Credit):**
+- Signal 4.1 Active: 2 hyperscalers show capex ≥30% revenue + flat margins (Slow-Burn, 2 quarters)
+- Signal 3.1 Active: IG credit spreads widen 60bps (Fast-Moving, 21 days)
+- **Result:** 2 signals, spans Categories 4, 3 → **ACTIVATE PHASE 2**
+
+**Scenario C (Does NOT Trigger - Pure Technical):**
+- Signal 2.1 Active: MU below 200-day MA
+- Signal 2.3 Active: DLR, EQIX below 200-day MA
+- Signal 2.4 Active: VIX >25 for 2 weeks
+- **Result:** 3 signals, but ALL Category 2 (technical only), no fundamental confirmation → **REMAIN PHASE 1**
+
+---
+
+### VII. PHASE 2: CORRECTION CAPTURE
+
+#### Activation Protocol (Day 0-7)
+
+**When Phase 2 triggers, execute the following sequence:**
+
+**Day 0-2: Immediate Actions**
+- [ ] **Stop selling new covered calls** - Let current calls expire or close if profitable
+- [ ] **Document activation** - Which signals fired, date/time, market conditions
+- [ ] **Alert accountability partner** (if applicable) - "Phase 2 activated per rules"
+- [ ] **Review puts deployment capital** - Calculate available firepower
+
+**Day 3-5: Position Liquidation**
+- [ ] **Sell all stock positions** - MU, WDC, NEE (if held)
+  - Use market orders for speed (accept small slippage vs limit order risk)
+  - Execute all sales same day if possible (avoid gap risk)
+  - Document sale prices and proceeds
+  
+- [ ] **Close uncovered NVDA calls**
+  - If in-the-money: Close immediately, capture profit
+  - If out-of-money <30 DTE: Let expire worthless
+  - If out-of-money >30 DTE: Close for salvage value (even if small loss)
+
+**Day 6-7: Capital Consolidation**
+- [ ] **Sweep all proceeds to SGOV** - Temporary safe harbor
+- [ ] **Calculate total puts deployment capital:**
+  - Stock sale proceeds: $________
+  - Uncovered calls recovery (if any): $________
+  - Accumulated premium (from Phase 1): $________
+  - **TOTAL PUTS BUDGET: $________**
+  
+- [ ] **Review put target list** - Verify option liquidity before deployment
+- [ ] **Prepare Level 1 deployment** - 30% of puts budget, select strikes/expiries
+
+**Day 7: Begin Puts Deployment (Level 1)**
+
+---
+
+#### Puts Deployment Capital
+
+**Expected Range:**
+- **Minimum:** $13,200 (stock positions only, if uncovered calls total loss)
+- **Conservative:** $15,000 (stock + modest premium)
+- **Moderate:** $18,000 (stock + good premium + partial uncovered recovery)
+- **Optimistic:** $21,000 (stock + max premium + full uncovered recovery)
+
+**Planning Assumption:** Use $15,000 as base case for position sizing.
+
+---
+
+#### Three-Tier Puts Structure
+
+**Allocation Philosophy:**
+- Core thesis names (50%) - Highest conviction, direct exposure
+- AI infrastructure leaders (30%) - Beta to broader AI correction
+- Spillover/systemic (20%) - Captures contagion if thesis extends beyond semis
+
+---
+
+**TIER 1: Core Thesis Names (50% of puts budget = ~$7,500)**
+
+These are the names you were LONG in Phase 1—now betting they collapse.
+
+**MU (Micron) Puts - 20% of puts budget (~$3,000)**
+- **Rationale:** Core memory thesis, highest conviction
+- **Strike selection:** 10-15% OTM (below current price when deploying)
+  - Example: If MU at $80 when Phase 2 triggers, target $68-72 strikes
+- **Expiry ladder:**
+  - 40% → 3-4 months out
+  - 40% → 5-6 months out
+  - 20% → 7-9 months out
+- **Position size:** 4-6 contracts spread across expiries (depending on premium)
+
+**WDC (Western Digital) Puts - 15% of puts budget (~$2,250)**
+- **Rationale:** HDD/NAND exposure, storage sector vulnerability
+- **Strike selection:** 10-15% OTM
+- **Expiry ladder:** Same 40/40/20 structure
+- **Position size:** 3-5 contracts
+
+**STX (Seagate) Puts - 10% of puts budget (~$1,500)**
+- **Rationale:** Pure HDD play, completes storage sector coverage
+- **Strike selection:** 10-15% OTM
+- **Expiry ladder:** Same 40/40/20 structure  
+- **Position size:** 2-4 contracts
+
+**NEE (NextEra Energy) Puts - 5% of puts budget (~$750)** *[Conditional]*
+- **Deploy ONLY IF:** Signal 6.1 or 6.2 (power-specific) active
+- **Rationale:** Datacenter power demand failure, stranded renewable assets
+- **Strike selection:** 10-15% OTM
+- **Expiry:** Single expiry, 5-6 months out (simpler)
+- **If not deploying:** Reallocate to MU (increase to 25%)
+
+---
+
+**TIER 2: AI Infrastructure Leaders (30% of puts budget = ~$4,500)**
+
+**NVDA (Nvidia) Puts - 15% of puts budget (~$2,250)**
+- **Rationale:** Highest beta to AI correction, maximum leverage
+- **Strike selection:** 10-20% OTM (NVDA more volatile, can go deeper OTM)
+  - Example: If NVDA at $140, target $112-126 strikes
+- **Expiry ladder:** 40/40/20 structure
+- **Position size:** 2-3 contracts (NVDA options expensive)
+
+**AVGO (Broadcom) OR AMD Puts - 10% of puts budget (~$1,500)**
+- **Rationale:** AI chip diversification, not just NVDA
+- **Choose based on:** Which shows more technical weakness when Phase 2 triggers
+- **Strike selection:** 10-15% OTM
+- **Expiry:** 5-6 months (single expiry, simplicity)
+
+**ETN (Eaton) Puts - 5% of puts budget (~$750)** *[Conditional]*
+- **Deploy ONLY IF:** Electrical equipment signal emerges (supply chain stress)
+- **Rationale:** Power management equipment demand craters with datacenter slowdown
+- **Strike selection:** 10-15% OTM
+- **Expiry:** 3-4 months (industrial stocks move faster than semis in downturns)
+- **If not deploying:** Reallocate to NVDA (increase to 20%)
+
+---
+
+**TIER 3: Broad Spillover/Systemic (20% of puts budget = ~$3,000)**
+
+**QQQ (Nasdaq-100 ETF) Puts - 10-15% of puts budget (~$1,500-2,250)**
+- **Deploy ONLY IF:** ≥3 signals active AND VIX >30
+- **Rationale:** AI correction becomes broader tech/market correction
+- **Strike selection:** 5-10% OTM (less aggressive, this is hedge not thesis)
+- **Expiry:** 3-4 months
+- **If not deploying:** Keep in cash (SGOV), adds to Tier 1/2 later if thesis expands
+
+**DLR (Digital Realty) OR EQIX (Equinix) Puts - 5-10% of puts budget (~$750-1,500)**
+- **Rationale:** Datacenter REITs vulnerable to utilization collapse
+- **Strike selection:** 10-15% OTM
+- **Expiry:** 5-6 months (REITs slow to react, longer dated)
+- **Choose one:** DLR more liquid, EQIX more pure-play
+
+---
+
+#### Position Sizing Example ($15,000 Puts Budget)
+
+| Tier | Ticker | Allocation | Approx $ | Contracts* | Expiry Mix |
+|------|--------|------------|----------|------------|------------|
+| 1 | MU | 20% | $3,000 | 5-6 | 40/40/20 |
+| 1 | WDC | 15% | $2,250 | 4-5 | 40/40/20 |
+| 1 | STX | 10% | $1,500 | 3-4 | 40/40/20 |
+| 1 | NEE | 5% | $750 | 1-2 | Single |
+| 2 | NVDA | 15% | $2,250 | 2-3 | 40/40/20 |
+| 2 | AVGO/AMD | 10% | $1,500 | 2-3 | Single |
+| 2 | ETN | 5% | $750 | 1-2 | Single |
+| 3 | QQQ | 10% | $1,500 | 3-4 | Single |
+| 3 | DLR/EQIX | 5% | $750 | 1-2 | Single |
+| - | Reserved | 5% | $750 | - | - |
+| **TOTAL** | | **100%** | **$15,000** | **~25-30** | |
+
+*Contract counts are estimates; actual depends on premium at deployment
+
+---
+
+#### Expiry Ladder Rationale (40/40/20 Structure)
+
+**Why this distribution:**
+
+**40% at 3-4 months:**
+- Captures immediate correction move
+- Lower theta decay initially
+- Can sell if thesis plays out quickly
+
+**40% at 5-6 months:**
+- Allows for delayed correction (thesis right, timing off)
+- Sweet spot for premium vs time value
+- Core position size
+
+**20% at 7-9 months:**
+- Tail insurance against slow-motion collapse
+- Reduces "right thesis, wrong timing" failure
+- Most will expire worthless (acceptable)
+
+**This structure solves:** "What if correction takes 8 months instead of 3?"
+
+---
+
+#### Volatility-Based Position Scaling *(NEW - Advanced)*
+
+**Adjust position size based on VIX at deployment:**
+
+| VIX Level | Size Multiplier | Rationale |
+|-----------|-----------------|-----------|
+| 15-20 | 1.2x | Puts cheap (low fear), buy more |
+| 20-30 | 1.0x | Base case (normal volatility) |
+| 30-40 | 0.6x | Puts expensive (high fear), buy less |
+| 40+ | 0.4x | Extreme premium, minimal positions |
+
+**Application:**
+- If VIX at 35 when Phase 2 triggers, reduce Tier 1/2 allocations by 40%
+- Keeps cash to add later if volatility calms and puts cheapen
+- Prevents overpaying for panic premium
+
+**Example:**
+- Base plan: $3,000 to MU puts
+- VIX at 35: $3,000 × 0.6 = $1,800 to MU puts
+- Remaining $1,200 → SGOV, deploy later if VIX <25
+
+---
+
+#### Escalation Ladder (Deploy in Tranches)
+
+**Level 1: Initial Probe (30% of puts budget = ~$4,500)**
+- **Timing:** Days 7-14 after Phase 2 activation
+- **Purpose:** Establish cost basis, test thesis
+- **Allocation:**
+  - Tier 1: $2,250 (half of Tier 1 budget)
+  - Tier 2: $1,350 (half of Tier 2 budget)
+  - Tier 3: $900 (half of Tier 3 budget)
+- **Strikes:** Start with 10-12% OTM (not aggressive yet)
+- **Expiries:** Favor longer-dated (5-6 month) for initial positions
+
+**Level 2: Confirmation Add (40% of puts budget = ~$6,000)**
+- **Timing:** 2-4 weeks after Level 1, if conditions met
+- **Triggers:**
+  - Stocks down >10% from Level 1 entry
+  - Fundamentals deteriorating further (new signals activating)
+  - Credit spreads widening
+  - VIX sustained >25
+- **Allocation:**
+  - Tier 1: $3,000 (completes Tier 1)
+  - Tier 2: $1,800 (completes Tier 2)
+  - Tier 3: $1,200 (completes Tier 3)
+- **Strikes:** Can go slightly more aggressive (12-15% OTM)
+- **Expiries:** Mix of 3-4 month and 5-6 month
+
+**Level 3: Full Conviction (30% of puts budget = ~$4,500)**
+- **Timing:** Only if decline continues AND accelerates
+- **Triggers (ALL required):**
+  - Stocks down >20% from Phase 2 activation
+  - ≥4 signals active (thesis strengthening)
+  - Credit markets confirming stress (spreads >100bps wider)
+  - Breadth deteriorating (>70% of SPY components declining)
+- **Allocation:** Reserved capital from Levels 1-2 + any undeploys
+- **Use:** Add to existing positions (average down on winners) OR open new names if opportunities emerge
+- **Risk:** Level 3 is OPTIONAL—if decline happens fast, Levels 1-2 may capture most of move
+
+**Critical Rule: Never deploy all capital at once—reality must earn escalation.**
+
+---
+
+#### Exit Conditions for Puts
+
+**Take Profit Triggers:**
+
+**Individual Position Profit Management:**
+- **+100% return:** Sell 50%, let 50% run with house money
+- **+200% return:** Sell 75%, keep 25% for potential acceleration
+- **+300% return:** Sell 90%, keep 10% as "lottery ticket"
+
+**Full Thesis Realization:**
+- If correction thesis fully plays out (stocks down 30-40%, multiple signals confirmed for 2+ quarters):
+  - Exit all remaining puts
+  - Return to 90-95% SGOV (safe assets)
+  - Wait 6+ months before considering new risk
+
+**Systematic Exit (Time-Based):**
+- At 30 days to expiry: Close any remaining positions >50% profit
+- At 14 days to expiry: Close all positions (don't let theta eat profits)
+- At 7 days to expiry: Accept whatever value remains
+
+---
+
+**Cut Loss Triggers:**
+
+**Market Reverses (Thesis Invalidated):**
+- If stocks recover >50% from correction lows on real fundamental improvement (not just bounce)
+- If ≥3 failure test conditions trigger (see Section VIII)
+- **Action:** Close all puts, accept losses, return to safe assets
+
+**Individual Position Stop Loss:**
+- If any single put loses >50% of initial value
+- **Evaluate:** Is thesis still intact but timing wrong? Or is thesis broken?
+- **If timing:** Hold and wait (you sized for this scenario)
+- **If broken:** Exit immediately
+
+**Theta Erosion Management:**
+- If puts lose 30% value but stocks haven't moved (pure time decay):
+- **Review:** Are signals still active? Any new signals?
+- **If yes:** Hold (thesis intact, need more time)
+- **If no:** Exit (you were early or wrong)
+
+---
+
+### VIII. OBJECTIVE FAILURE TESTS
+
+Failure tests are **non-negotiable circuit breakers**. When triggered, they override conviction and force capital preservation.
+
+---
+
+#### Phase 1 Failure Test (Melt-Up Thesis Wrong)
+
+**Exit covered calls immediately if 2+ occur within 60-day window:**
+
+1. **Semiconductor Bear Market**
+   - SOX Index declines >20% from recent high
+   - Before any Phase 2 signals trigger
+   - Suggests correction started prematurely, melt-up thesis failed
+
+2. **Position Drawdown Exceeds Tolerance**
+   - MU or WDC decline >25% from entry price
+   - While still in Phase 1 (no signal-driven rotation)
+   - Indicates fundamental weakness, not just volatility
+
+3. **AI Capex Cuts Announced Early**
+   - ≥2 hyperscalers cut FY capex guidance >10%
+   - Before other signals confirm broader correction
+   - Suggests demand collapsed faster than anticipated
+
+4. **Geopolitical/Supply Chain Shock**
+   - Major disruption to memory/storage supply chains (e.g., Taiwan conflict, fab accident)
+   - Fundamentally changes thesis (supply shock vs demand weakness)
+
+5. **Margin Call Risk (If Using Portfolio Margin - Should Never Happen)**
+   - Not applicable under current no-leverage rules
+   - Included as reminder: if you ever violate no-leverage rule, this triggers
+
+**Failure Action:**
+- Sell all stock positions immediately (MU, WDC, NEE)
+- Close uncovered calls (salvage what's possible)
+- Move to 85-90% SGOV
+- **Trading freeze:** 90 days minimum, no new risk positions
+- **Post-mortem:** Document what went wrong, update Master Plan if systemic issue identified
+
+---
+
+#### Phase 2 Failure Test (Correction Thesis Wrong)
+
+**Exit all puts immediately if 3+ conditions persist for 2 consecutive quarters:**
+
+1. **CRE Refinancing Improves Materially**
+   - Commercial real estate refinancing becomes easy without government backstops
+   - Indicates credit markets healthy despite AI concerns
+   - Suggests broader financial system not stressed
+
+2. **AI Capex Accelerates Despite Concerns**
+   - Hyperscalers increase capex guidance >15% despite earlier signals
+   - Memory/storage orders surge instead of declining
+   - Thesis was wrong about demand destruction
+
+3. **Enterprise AI Adoption Exceeds Expectations**
+   - Major enterprises report ROI on AI deployments
+   - Adoption metrics (seats, usage, revenue) accelerate
+   - Reliability concerns were overstated or solved
+
+4. **Memory/Storage Demand Sustains Despite Macro Weakness**
+   - DRAM/NAND pricing stabilizes or rises
+   - Inventory levels normalize quickly
+   - Non-AI demand (smartphones, PCs, edge) offsets any AI weakness
+
+5. **Stocks Recover >50% From Lows on Fundamental Improvement**
+   - Not just technical bounce, but:
+   - Earnings beats
+   - Margin expansion
+   - Guidance raises
+   - New customer wins announced
+
+6. **Fed Pivots to Tightening**
+   - Fed raises rates or stops cuts due to inflation reacceleration
+   - Changes macro backdrop (equities might fall but for different reason than thesis)
+
+7. **New Technology Breakthrough Extends AI Cycle**
+   - Major advancement (e.g., AGI achieved, energy efficiency 10x improvement)
+   - Fundamentally changes calculus on AI viability
+   - Thesis timeframe extended beyond horizon
+
+**Failure Action:**
+- Close all puts within 5 trading days
+- Accept total capital loss on puts budget (was sized for this)
+- Move to 90-95% SGOV
+- **Reflection period:** 6 months minimum before new thesis
+- **Analysis:** What did I miss? Update mental model, don't repeat
+
+---
+
+### IX. GOVERNANCE & DISCIPLINE
+
+#### Decision Authority
+
+**Immutable Rules:**
+- **Single decision-maker:** No committees, no voting, no consensus-seeking
+- **Quarterly decisions only:** Weekly observation, monthly call rolling, quarterly strategy pivots
+- **No mid-quarter panic:** Market volatility does not trigger unscheduled changes
+- **Exception:** Failure tests auto-trigger exits (no discretion)
+
+**Rationale:**
+- Committees dilute responsibility and create groupthink
+- Mid-quarter changes are almost always emotional, not rational
+- Failure tests exist precisely to override emotional attachment to thesis
+
+---
+
+#### Communication Protocol (If Friends/Family Capital Involved)
+
+**Quarterly Update Memo (ONLY Communication):**
+
+**Sent:** Within 7 days of quarter end (Jan 7, Apr 7, Jul 7, Oct 7)
+
+**Template:**
+
+```
+QUARTERLY INVESTOR UPDATE
+Period: Q[X] 20XX
+
+I. PERFORMANCE SUMMARY
+Your account value: $______
+Quarterly return: ___%
+Inception-to-date return: ___%
+SPY return (same periods): ___% / ___%
+
+II. PORTFOLIO COMPOSITION
+Safe assets (SGOV): ___%
+Covered call positions: ___%
+Uncovered calls: ___%
+Put positions: __% (if Phase 2)
+Current phase: Phase 1 (Melt-Up) / Phase 2 (Correction)
+
+III. SIGNAL STATUS
+Active signals this quarter: __ / 20+
+  - Category 1 (Fundamentals): __
+  - Category 2 (Technical): __
+  - Category 3 (Credit/Macro): __
+  - Category 4 (Capex/Pricing): __
+  - Category 5 (Confidence): __
+  - Category 6 (Power): __
+  - Category 7 (Construction): __
+Phase transition: Triggered / Not Triggered / Monitoring
+
+IV. ACTIVITY THIS QUARTER
+Covered calls sold: __ contracts, $____ premium collected
+Assignments: __ (if any)
+Uncovered calls: [Active/Expired/Closed - outcome]
+Puts deployed: [If Phase 2 - positions, strikes, expiries]
+Puts exited: [If any - profit/loss realized]
+
+V. PROCESS ADHERENCE
+Rules followed: Yes / No
+Violations (if any): [Explanation - required if "No"]
+Failure tests evaluated: Yes
+  - Phase 1 failure conditions: __ / 5 met (threshold: 2)
+  - Phase 2 failure conditions: __ / 7 met (threshold: 3 for 2 quarters)
+
+VI. OUTLOOK (Qualitative Only)
+What we're watching:
+- [Key signals on watchlist]
+- [Emerging risks or opportunities]
+- [No predictions or promises]
+
+Next quarter priorities:
+- [e.g., "Continue Phase 1 call selling" or "Monitor for Phase 2 escalation to Level 2"]
+
+VII. REMINDERS
+- This is long-term capital (5+ year minimum horizon)
+- Quarterly volatility is expected and acceptable
+- Do not compare to daily market moves or friend's portfolios
+- Discipline over returns—process adherence is success metric
+- Contact only for: Account questions, document access, or withdrawal requests
+  - NOT for: Strategy input, market commentary, or performance anxiety
+
+Thank you for your continued trust and patience.
+
+[Signature]
+```
+
+**What is NOT communicated:**
+- Daily/weekly price movements
+- Intra-quarter position changes (call rolling, etc.)
+- Missed opportunities or "what ifs"
+- Comparisons to hot stocks or benchmarks
+- Emotional state or conviction level
+- Forward return expectations or projections
+
+**Why this discipline:**
+- Prevents mid-quarter performance pressure
+- Reduces relationship strain from short-term volatility
+- Sets proper expectations (long-term, process-driven)
+- Protects decision-maker from noise
+
+---
+
+#### Psychological Safeguards
+
+**Phase 1 Temptations & Pre-Commitments:**
+
+| Temptation | Pre-Committed Response |
+|------------|------------------------|
+| "Stock is running hard, I should stop selling calls to capture unlimited upside" | "I will sell the next 30-45 DTE call as planned. If assigned, I captured upside plus premium. That IS success, not failure." |
+| "Premium this month is only 1.8%, not worth the effort" | "I will continue selling calls unless premium <1.5% for 2 consecutive months. One slow month is noise, not signal." |
+| "Friend made 60% in NVDA while I'm making 12% annualized, I'm underperforming" | "Different games. Friend is playing growth momentum, I'm playing capital preservation + asymmetric puts optionality. Apples and oranges." |
+| "I should use margin to buy more stock and sell more calls" | "NO. No leverage under any circumstances. Violating this corrupts entire system." |
+| "Signals are appearing, maybe I should rotate early to get better put prices" | "Phase 2 activates when ≥2 signals meet persistence requirements across ≥2 categories. Early rotation is guessing, not discipline." |
+
+**Phase 2 Temptations & Pre-Commitments:**
+
+| Temptation | Pre-Committed Response |
+|------------|------------------------|
+| "Puts are down 40% but thesis is still valid, should I add more?" | "Only add if Level 2 or Level 3 escalation conditions met. No averaging down outside ladder. Losses within sizing tolerance." |
+| "Stock bounced 15%, maybe correction is over, should I exit puts?" | "Check failure test conditions. If <3 met, thesis remains intact. Short-term bounces are noise." |
+| "VIX spiked to 35, puts are expensive, maybe I should wait" | "Use volatility scaling: Deploy 60% of planned allocation at VIX 30-40, reserve rest for cheaper entry if VIX calms." |
+| "Only deployed Level 1, but stocks already down 25%, should I rush to Level 2?" | "Level 2 requires 2-4 weeks observation PLUS deteriorating fundamentals. Patience. If I miss some move, that's acceptable—chasing guarantees mistakes." |
+| "Thesis is playing out perfectly, I should lever up with margin for bigger gains" | "NO. This is the EXACT moment ego destroys discipline. No leverage, ever." |
+
+**General Temptations & Pre-Commitments:**
+
+| Temptation | Pre-Committed Response |
+|------------|------------------------|
+| "I should raise F&F money now to scale this up" | "Not until 12+ months of demonstrated rule adherence. Capital compounds, reputation doesn't repair." |
+| "This new AI trading algorithm looks promising, I should try it" | "Only via innovation bucket (max 2% of portfolio) after backtesting. No main strategy changes." |
+| "Maybe I should diversify into crypto/commodities/forex to hedge" | "Thesis is specific to AI infrastructure correction. Diversification without conviction is fear, not strategy." |
+
+---
+
+#### Counter-Measures to Maintain Discipline
+
+1. **Written Pre-Commitment**
+   - Print this Master Plan
+   - Sign commitment page
+   - Re-read Section XIV (Final Reality Check) before every quarterly review
+
+2. **Quarterly-Only Decision Rule**
+   - All strategic changes happen on quarterly cycle
+   - Observation between quarters, action only at reviews
+   - Exceptions: Failure tests, scheduled call rolling
+
+3. **Accountability Partner (Optional)**
+   - Someone who has read this plan
+   - You report adherence to them monthly
+   - They can't override decisions, but can ask: "Are you following your rules?"
+
+4. **Emotion Journaling**
+   - Document temptations when they arise
+   - Write: "I felt [emotion] because [trigger], but I will [follow rule] because [reason]"
+   - Review journal quarterly to identify patterns
+
+5. **Failure Test Objectivity**
+   - Failure conditions are quantitative, not interpretable
+   - If 2+ (Phase 1) or 3+ (Phase 2) conditions met, exit is automatic
+   - No "just one more quarter to see if it reverses"
+
+---
+
+### X. RISK PARAMETERS (Hard Limits)
+
+#### Maximum Loss Scenarios
+
+**Phase 1 Maximum Drawdown:**
+- Covered call stocks drop 50% before exit: -$6,350 (MU + WDC + NEE)
+- Uncovered NVDA calls total loss: -$1,800 to -$3,000
+- **Phase 1 Max Loss: -$8,150 to -$9,350 (13.6-15.6% of total capital)**
+
+**Phase 2 Maximum Drawdown:**
+- All puts expire worthless: -$15,000 to -$21,000
+- **Phase 2 Max Loss: -$21,000 (35% of total capital)**
+
+**Combined Worst Case (Both Phases Fail Sequentially):**
+- Phase 1 loss: -$9,350
+- Phase 2 loss: -$21,000
+- **Total Maximum Loss: -$30,350 (50.6% of starting capital)**
+- **Remaining Capital: ~$29,650 (still 49.4% preserved in SGOV)**
+
+**Absolute Portfolio Drawdown Circuit Breaker:**
+- If total capital falls below $45,000 (25% total loss from $60k start):
+  - **IMMEDIATE STOP** - Exit all risk positions
+  - Move to 95% SGOV
+  - No new risk positions for 6 months minimum
+  - Full system review required before resuming
+
+---
+
+#### Leverage Prohibition (Absolute)
+
+**Forbidden Actions:**
+- No margin borrowing (Reg T or portfolio margin)
+- No portfolio loans or securities-based lines of credit
+- No selling naked calls or naked puts (covered calls only)
+- No futures or leveraged ETFs
+- No options strategies with undefined risk (e.g., short straddles, ratio spreads)
+
+**Allowed Risk Structures:**
+- Stock ownership (long only)
+- Covered calls (short call against long stock)
+- Long put options (defined risk)
+- Long call options (defined risk)
+
+**Why this matters:**
+- Leverage can force liquidation at worst moment
+- Undefined risk can exceed total capital
+- Margin calls destroy discipline and relationships
+- This system survives by never being forced to act
+
+---
+
+#### Position Concentration Limits (Hard Caps)
+
+**Individual Position Limits:**
+- No single stock >20% of total capital
+  - Current: MU at 14.2%, WDC at 4.5%, NEE at 2.5% (all compliant)
+- No single put position >8% of capital
+  - Example: MU puts capped at $4,800 of $60k total
+- No single options contract >2% of capital
+  - Example: Single NVDA call capped at $1,200
+
+**Sector Concentration Limits:**
+- No single sector >60% of risk capital
+  - Current: Memory/storage (MU + WDC + STX) at ~35% (compliant)
+  - Semiconductor total (adding NVDA, AMD, AVGO) could reach 50% (still compliant)
+- Tech sector total <70% of risk capital
+  - Current estimate: 60-65% depending on energy allocation
+
+**Correlation Risk Management:**
+- If positions have correlation >0.8 (e.g., MU and WDC), treat as single sector for limits
+- Diversification must be real (different failure modes), not cosmetic
+
+---
+
+### XI. TAX CONSIDERATIONS
+
+#### Tax Lot Accounting Strategy
+
+**Setup (Required Before Deployment):**
+- Brokerage account tax lot method: **Specific Identification** (not FIFO, not Average Cost)
+- Allows selective tax loss harvesting
+- Enables long-term vs short-term gain optimization (if positions held >1 year)
+
+---
+
+#### Phase 1 Tax Treatment
+
+**Covered Call Premium:**
+- Taxed as **short-term capital gain** (ordinary income rates)
+- Realized when call expires worthless OR when closed
+- Not taxed when sold (only when obligation extinguished)
+
+**Stock Sales (If Assigned):**
+- Holding period determines long-term vs short-term
+  - <1 year: Short-term capital gain (ordinary rates)
+  - >1 year: Long-term capital gain (preferential rates)
+- Covered call sales can reset holding period (IRS "straddle" rules)
+  - Likely all gains will be short-term due to monthly call rolling
+
+**Uncovered Call Options:**
+- Profits/losses = **short-term capital gain/loss** (regardless of holding period)
+- Loss on expiry = capital loss (can offset other gains)
+
+---
+
+#### Phase 2 Tax Treatment
+
+**Put Option Gains/Losses:**
+- All = **short-term capital gain/loss** (strategies here all <1 year holding)
+- Realized when sold (profit-taking) or expired (loss)
+
+**Wash Sale Rule:**
+- Applies if you buy back same/similar position within 30 days of loss
+- Not expected to be issue (thesis is directional, not round-trip trading)
+
+---
+
+#### Tax Optimization Strategies
+
+**December Tax Loss Harvesting:**
+- Review all positions in mid-December
+- If sitting on unrealized losses: Consider selling to realize loss
+- Can offset other gains (salary, capital gains elsewhere)
+- Be mindful of wash sale rule (don't rebuy within 30 days)
+
+**Quarterly Estimated Tax Payments (If Applicable):**
+- If significant realized gains, may owe quarterly estimates to IRS/state
+- Consult tax professional to avoid underpayment penalties
+- Generally applies if expecting >$1,000 tax liability from trading
+
+**Record Keeping:**
+- Monthly tally of:
+  - Premium collected (covered calls)
+  - Realized gains/losses (closed positions, assignments, expirations)
+  - Wash sales (if any)
+- Reconcile against Form 1099-B from broker annually
+
+---
+
+#### Estimated Tax Burden (Scenarios)
+
+**Scenario A: Phase 1 Only, Moderate Success**
+- Premium collected: $3,800/year
+- Stock gains (if assigned): +$1,500
+- Uncovered call loss: -$1,800
+- **Net short-term gain: $3,500**
+- **Tax (assume 30% effective rate): ~$1,050**
+
+**Scenario B: Phase 2 Activated, Thesis Correct**
+- Phase 1 gains: +$4,000 (premium + stock sales)
+- Phase 2 puts profit: +$25,000 (on $15k deployed)
+- **Net short-term gain: $29,000**
+- **Tax (assume 35% effective rate for higher bracket): ~$10,150**
+- Set aside in SGOV immediately (don't reinvest tax liability)
+
+**Scenario C: Phase 2 Activated, Thesis Wrong**
+- Phase 1 gains: +$4,000
+- Phase 2 puts loss: -$15,000
+- **Net short-term loss: -$11,000**
+- Can offset other income up to $3,000/year, carry forward remainder
+- No tax owed, may reduce other tax liability
+
+**Tax Planning Rule:**
+- Set aside 25-35% of net realized gains in SGOV for tax payment
+- Don't reinvest this reserved capital
+- Pay estimates quarterly if gains >$5,000 in any quarter
+
+---
+
+### XII. TIMELINE & MILESTONES
+
+#### Pre-Deployment Phase (Now - February 14, 2025)
+
+**Week 1-2 (Dec 25, 2024 - Jan 7, 2025): System Finalization**
+- [ ] Finalize Master Plan v2.0 (this document)
+- [ ] Print and sign commitment page
+- [ ] Create tracking spreadsheets (Appendix templates)
+- [ ] Set up brokerage account (if not already existing)
+- [ ] Verify options approval (Level 2 minimum: covered calls, long puts/calls)
+- [ ] Configure tax lot accounting to "Specific ID"
+- [ ] Set calendar reminders:
+  - Monthly (3rd Friday): Options expiry, roll calls
+  - Quarterly (Jan 1, Apr 1, Jul 1, Oct 1): Formal reviews
+
+**Week 3-8 (Jan 8 - Feb 14, 2025): Paper Trade Pilot**
+- [ ] Track what covered calls you WOULD sell (strikes, premium)
+- [ ] Monitor signals daily (build familiarity with data sources)
+- [ ] Document emotional reactions:
+  - When did you want to deviate from plan?
+  - What news triggered anxiety or excitement?
+  - How did you feel during simulated drawdowns?
+- [ ] Test brokerage platform:
+  - Practice options quotes, order entry
+  - Verify data feeds (real-time quotes if needed)
+  - Check fill quality on paper trades
+- [ ] Identify accountability partner (optional but recommended)
+
+**Week 9 (Feb 15, 2025): Go-Live Deployment**
+- [ ] Re-read Section XIV (Final Reality Check) that morning
+- [ ] Execute all four deployment components **same day:**
+  - $45,000 → SGOV
+  - ~$8,500 → MU stock purchase (~110-115 shares)
+  - ~$2,700 → WDC stock purchase (~50-55 shares)
+  - ~$1,500 → NEE stock purchase (~18-20 shares) *if liquidity check passed*
+  - $1,800-3,000 → NVDA call purchase (1-2 contracts, June-Sept expiry, 10-15% OTM)
+- [ ] Document entry prices, strikes, expiries
+- [ ] Sell first round of covered calls (30-45 DTE, 5-10% OTM) on MU, WDC, NEE
+- [ ] Close browser/app after deployment—no checking for 7 days
+
+---
+
+#### Pilot Phase (Months 1-6: Feb 15 - Aug 15, 2025)
+
+**Monthly Cycle (Repeats 6 Times):**
+
+**Week 1 (Post-3rd-Friday expiry):**
+- [ ] Review previous month's covered calls:
+  - Expired worthless (keep premium) OR
+  - Assigned (stock called away, close position) OR
+  - Rolled forward (extended to next month)
+- [ ] Collect and transfer premium to SGOV
+- [ ] Sell new 30-45 DTE covered calls on remaining positions
+- [ ] Update monthly tracking spreadsheet:
+  - Premium collected this month: $______
+  - Cumulative premium: $______
+  - Positions assigned: [Y/N, which tickers]
+- [ ] Update signal tracker (Active/Inactive/Emerging for all 20+ signals)
+
+**Week 2-4:**
+- [ ] Observe only—no actions
+- [ ] Sunday 15-min check-ins:
+  - Price action vs 200-day MA
+  - VIX level
+  - Any major news (earnings, cancellations, failures)
+- [ ] Continue emotion journal:
+  - What tempted you this week?
+  - Did you resist? Why?
+
+**Monthly Pilot Journal Entry (Last Sunday of Month):**
+- [ ] Complete journal template (see Section IX appendix)
+- [ ] Document lessons learned
+- [ ] Review for rule violations (should be zero)
+
+---
+
+**Quarterly Milestones (Q1-Q2 2025):**
+
+**Q1 Review (April 1, 2025) - Month 2 of Pilot:**
+- [ ] Count active signals (should have tracking data)
+- [ ] Evaluate: Are signals framework actionable or too ambiguous?
+- [ ] Assess: Did I follow rules 100%? (No violations target)
+- [ ] Review: Premium collection vs projections
+- [ ] Decision: Any clarifications needed to Master Plan? (NO strategy changes)
+- [ ] Prepare first quarterly report (practice for future F&F format)
+
+**Q2 Review (July 1, 2025) - Month 5 of Pilot:**
+- [ ] Formal 6-month pilot assessment:
+  - Discipline adherence: __/6 months perfect (target: 6/6)
+  - Emotional resilience: Temptations resisted __/__
+  - System robustness: Signals clear? Execution smooth?
+  - Operational competence: Any mistakes? (Missed expiries, wrong strikes, etc.)
+- [ ] **GO/NO-GO DECISION:**
+  - **GO (Proceed to Talent Integration):** If 6/6 months rule adherence + no major operational issues
+  - **NO-GO (Extend Pilot):** If any significant violations or execution problems
+    - Extend pilot 3-6 months, diagnose gaps
+    - Do NOT proceed to talent or F&F until discipline proven
+
+---
+
+#### Talent Integration Phase (Months 7-12: Aug 15, 2025 - Feb 15, 2026)
+
+*Only proceed if Pilot Phase successful (6/6 months rule adherence)*
+
+**Month 7 (Aug 2025):**
+- [ ] Hire 1 Sector Specialist (test talent framework)
+  - Role: Semiconductor sector monitor (MU, WDC, SOX, DRAM/NAND pricing)
+  - Compensation: $1,000-1,500/month (or 3-month contract to start)
+  - Deliverable: Monthly written memo (see Talent RFP template in Appendix)
+- [ ] Establish communication protocol:
+  - Specialist submits memo by 25th of each month
+  - Principal reads, files, makes decisions alone
+  - No live meetings, no group discussions
+
+**Month 8-12 (Sep 2025 - Feb 2026):**
+- [ ] Receive and archive specialist memos (should have 5-6 by end)
+- [ ] Evaluate talent ROI:
+  - Did specialist catch signals you missed?
+  - Did memos improve decision quality?
+  - Did talent introduce bias or noise?
+  - Cost vs value: $5,000-9,000 spent, worth it?
+- [ ] Continue solo capital management (no external capital yet)
+- [ ] Build signal backtest database:
+  - Which signals triggered in 2024-2025?
+  - Which were predictive vs noise?
+  - Refine persistence thresholds if needed
+- [ ] Prepare investor-grade quarterly reports (Q3, Q4 2025)
+  - Practice format from Section IX
+  - Build track record documentation
+
+**Q4 Review (Jan 1, 2026) - Month 12:**
+- [ ] **GATE 2 DECISION: Talent Review**
+  - Question: Did talent improve decisions without corrupting process?
+  - **If YES:** Proceed to F&F capital acceptance (Month 13+)
+  - **If NO:** Release specialist, return to solo, diagnose what failed
+    - Was specialist unqualified?
+    - Did I not listen to good inputs?
+    - Is talent integration not needed for this scale?
+
+---
+
+#### F&F Capital Phase (Months 13-18: Feb 2026 - Aug 2026)
+
+*Only proceed if Talent Phase successful + 12 months rule adherence*
+
+**Month 13 (Feb 2026):**
+- [ ] Formalize legal structure (choose one):
+  - **Option A:** Friends & Family LLC (recommended for 2-5 investors)
+    - Draft operating agreement (template in Appendix)
+    - Principal = Managing Member (100% control)
+    - F&F = Limited Members (capital only, no votes)
+  - **Option B:** Separately Managed Accounts (recommended for simplicity)
+    - Each F&F has own brokerage account
+    - Principal trades all accounts identically (model portfolio)
+    - No commingling, cleaner tax/legal
+- [ ] Set investor qualification criteria:
+  - Must read entire Master Plan
+  - Net worth >$500k (your returns won't make/break them)
+  - Minimum $25k investment (serious money, not play money)
+  - Maximum $100k per investor initially (prevent concentration)
+  - Relationship test: "Can I lose 50% of their money without ruining relationship?"
+- [ ] Accept first 2-3 F&F investors:
+  - Total external capital: $50-150k
+  - Combined AUM: $200-300k (including your $60k+ profits/premium)
+- [ ] Execute paperwork (operating agreement or SMA docs)
+- [ ] Add 2nd Sector Specialist (if AUM >$200k):
+  - Role: Energy/Power infrastructure monitor (NEE, DUK, datacenter power trends)
+  - Compensation: $1,000-1,500/month
+  - Total talent cost: ~$2,000-3,000/month = $24-36k/year
+  - Acceptable at $200-300k AUM (8-18% of capital, high but acceptable for learning phase)
+
+**Month 14-18 (Mar - Aug 2026):**
+- [ ] Send quarterly letters to F&F investors (Apr, Jul 2026)
+  - Use template from Section IX
+  - No other communication (resist mid-quarter calls)
+- [ ] Monitor for performance pressure:
+  - Am I deviating from rules to "impress" investors?
+  - Are F&F respecting quarterly-only communication?
+  - Any relationship strain emerging?
+- [ ] Document F&F capital impact:
+  - Did external capital corrupt process? (Yes/No)
+  - Any rule violations? (Should be zero)
+  - Investor satisfaction: Realistic expectations set? (Qualitative)
+
+**Q3 Review (Jul 1, 2026) - Month 18:**
+- [ ] **GATE 3 DECISION: F&F Review**
+  - Question: Did F&F capital introduce performance pressure or rule-breaking?
+  - **If NO (success):** Proceed to scale (accept more F&F, up to $1-2M target AUM)
+  - **If YES (failure):** Return capital to investors, revert to solo or small group
+    - Diagnose: Was it wrong investors? Or am I not ready for external capital?
+    - Be honest: Some people are better solo. No shame in that.
+
+---
+
+#### Scale & Innovation Phase (Months 19-24: Sep 2026 - Feb 2027)
+
+*Only proceed if F&F Phase successful + 18 months rule adherence*
+
+**Month 19-24:**
+- [ ] Scale F&F capital (if desired):
+  - Accept additional investors (keeping per-investor max at $100k)
+  - Total AUM target: $500k-2M
+  - Principal capital remains >30% of total (stay majority stakeholder)
+- [ ] Expand talent roster (if AUM >$500k):
+  - Add Quant Monitor ($1,500-2,000/month)
+    - Role: Backtest signals, build alert systems, track accuracy
+  - Optional: Add Behavioral Coach if pilot journals showed recurring issues
+  - Total talent cost at scale: $42-48k/year (acceptable at $1M+ AUM = ~4-5%)
+- [ ] Launch Innovation Testing (small allocations):
+  - 10% of premium → Innovation bucket (2% of portfolio max)
+  - Test 1-2 innovations per quarter:
+    - NLP earnings call sentiment analysis
+    - Alternative data (satellite imagery of datacenter construction)
+    - Volatility surface modeling for better covered call strikes
+  - Kill ruthlessly if ROI <3x cost
+  - Integrate only if >20% improvement vs core strategy
+
+**Q4 Review (Jan 1, 2027) - Month 24:**
+- [ ] **GATE 4 DECISION: Innovation Review**
+  - Question: Did innovation generate >20% improvement vs cost?
+  - **If YES:** Formalize innovation budget (2-5% of AUM annually)
+  - **If NO:** Kill innovation layer, stay core strategy
+    - Core strategy works—don't fix what isn't broken
+    - Innovation can be revisited later if needs change
+
+**2-Year Pilot-to-Scale Retrospective (Feb 2027):**
+- [ ] Review full journey:
+  - Capital: Started with $60k, now managing $______
+  - Discipline: __ consecutive quarters of rule adherence (target: 8/8)
+  - Relationships: Any damage from losses? (Should be zero)
+  - Learning: Key insights gained? System improvements made?
+  - Time commitment: Hours per week required? (Should be <10)
+  - Stress level: Sustainable long-term? (Honest answer)
+- [ ] **STRATEGIC DECISION: What's Next?**
+  - **Option A:** Stay boutique (<$2M AUM, lifestyle optimization)
+    - Maximize returns per hour of effort
+    - Preserve relationships, minimize stress
+    - Continue learning without scaling pressure
+  - **Option B:** Scale institutional (>$2M AUM, formalize fund)
+    - Requires: Legal/compliance infrastructure
+    - Hire: Operations manager, compliance officer
+    - Risk: Becomes job, not side discipline
+  - **Option C:** Return to solo
+    - If F&F capital became burden
+    - Refund investors, keep core strategy
+    - No shame—you built something valuable
+
+---
+
+### XIII. PERFORMANCE EXPECTATIONS (Reality Check)
+
+#### This System Is NOT Designed To:
+
+❌ Beat SPY/QQQ every quarter (or even annually)
+❌ Generate consistent monthly income (premium varies)
+❌ Impress friends with returns at dinner parties
+❌ Prove market timing works (it usually doesn't)
+❌ Scale to $50M+ AUM (not built for that)
+❌ Replace your job (unless you choose full-time later)
+❌ Make you rich quickly (slow capital compounding only)
+
+---
+
+#### This System IS Designed To:
+
+✅ Preserve capital through regime transitions (survive 30-50% drawdowns)
+✅ Capture asymmetric upside IF thesis correct (2-5x on puts)
+✅ Generate modest income while waiting (2-4% annually from premium)
+✅ Limit downside through defined risk (max loss 25-35% even if totally wrong)
+✅ Teach discipline under real market conditions (most valuable outcome)
+✅ Protect relationships through realistic expectations (no promises, no pressure)
+✅ Generate repeatable process (can be applied to future cycles)
+✅ Provide antifragile capital base (benefits from volatility)
+
+---
+
+#### Realistic Outcome Probabilities (3-Year Horizon)
+
+**Phase 1 (Covered Calls) Outcomes:**
+
+**60% Probability: Base Case**
+- Collect $3,000-4,500 premium over 12-18 months
+- Stocks flat to modestly up (+0 to +15%)
+- Some assignments, some call rollovers
+- **Total return: +8-18% over period**
+- Boring, but working as designed
+
+**25% Probability: Early Assignment**
+- Stocks rally hard (+20-30% in 6-9 months)
+- All positions assigned early
+- Capture upside to strike + premium
+- **Total return: +15-25%**
+- Miss some additional upside, but locked in gains before correction
+
+**10% Probability: Drawdown**
+- Stocks decline (-10 to -25%) before signals fire
+- Phase 1 failure test triggers OR signals activate
+- Rotate to Phase 2 or exit to safety
+- **Total return: -5 to -15%**
+- System worked (avoided worse), but uncomfortable
+
+**5% Probability: Black Swan**
+- Geopolitical shock, supply chain collapse, unexpected macro event
+- Rapid decline, failure tests trigger
+- Emergency exit, capital preserved in SGOV
+- **Total return: -10 to -20%**
+- Glad we had failure tests
+
+---
+
+**Phase 2 (Puts) Outcomes:**
+
+**50% Probability: Thesis Wrong or Early**
+- Puts expire worthless (-100% on puts allocation)
+- But Phase 1 gains + premium offset losses
+- **Total return: -5 to +5% (breakeven to modest loss)**
+- Acceptable outcome—sized for this scenario
+
+**30% Probability: Modest Correction**
+- Stocks decline -15 to -25%
+- Some puts profit (+50 to +150%)
+- Others expire worthless
+- **Total return: +10 to +30%**
+- Thesis partially validated, capital grew modestly
+
+**15% Probability: Significant Correction**
+- Stocks decline -30 to -40%
+- Most puts highly profitable (+150 to +300%)
+- Sold portions on way down, captured gains
+- **Total return: +40 to +80%**
+- Thesis fully validated, strong gains
+
+**5% Probability: Extreme Correction (Tail Event)**
+- Stocks decline >50% (2008-style crash)
+- Puts generate +300 to +500% returns
+- Systematic risk, broader than AI
+- **Total return: +100 to +200%**
+- Rare, but system positioned to capture
+
+---
+
+**Combined 3-Year Scenarios:**
+
+| Scenario | Probability | Cumulative Return | Notes |
+|----------|-------------|-------------------|-------|
+| Melt-up continues, no correction | 35% | +10-25% | Premium + stock gains, no Phase 2 |
+| Modest correction, thesis partially right | 30% | +15-40% | Phase 1 gains + some put profits |
+| Significant correction, thesis fully validated | 20% | +50-100% | Both phases work well |
+| Thesis wrong, both phases fail | 10% | -15 to -25% | Max loss scenario, but capital preserved |
+| Black swan (unrelated to thesis) | 5% | -20 to +50% | Wide range, depends on nature |
+
+**Expected Value (Probability-Weighted):**
+- Rough EV: +15-30% over 3 years = +5-10% annualized
+- **But:** High variance, non-linear outcomes
+- **Key:** Preservation in downside scenarios (never lose >25-35%)
+
+**Comparison to Alternatives:**
+
+| Strategy | Expected Return | Max Drawdown | Sharpe Ratio | Stress Level |
+|----------|-----------------|--------------|--------------|--------------|
+| This System | +5-10% annual | -25-35% | ~0.4-0.6 | Medium (process-driven) |
+| Buy & Hold SPY | +8-10% annual | -30-50% | ~0.5-0.7 | Low (passive) |
+| Buy & Hold NVDA | +15-25% annual | -50-70% | ~0.3-0.5 | Very High (volatile) |
+| 100% T-Bills | +4-5% annual | 0% | ~1.0+ | Very Low (no thought) |
+| Active Trading (most retail) | -5 to +5% annual | -40-60% | Negative | Extreme (burnout) |
+
+**This system sits between passive indexing and active trading:**
+- More thoughtful than buy-and-hold
+- Less stressful than day trading
+- Competitive returns with better risk management
+- Process generates learning, not just P&L
+
+---
+
+#### Success Definition (Non-Financial Metrics)
+
+**In 3 Years, Success Looks Like:**
+
+✅ **Process Mastery:**
+- 12 consecutive quarters of rule adherence (0 violations)
+- Comfortable sitting in 90% cash when rules dictate
+- No longer tempted by friends' hot stock tips
+- Quarterly reviews completed on schedule, documented
+
+✅ **Emotional Resilience:**
+- Can watch positions go against you without panic
+- Can watch friends outperform without FOMO
+- Comfortable with boredom (most months nothing happens)
+- Emotion journal shows declining temptation frequency
+
+✅ **Relationship Preservation:**
+- 0 damaged relationships from investment losses
+- F&F investors (if any) respect process and boundaries
+- Accountability partner (if any) sees you as disciplined
+- Family sees you as responsible steward, not gambler
+
+✅ **Knowledge Accumulation:**
+- Deep understanding of semiconductor/memory cycles
+- Fluent in signal interpretation (can spot regime changes)
+- Comfortable with options mechanics (no rookie mistakes)
+- Can teach this system to someone else coherently
+
+✅ **Capital Antifragility:**
+- Portfolio survived at least one 10%+ drawdown
+- System performed as designed under stress
+- Confident it will preserve capital in next crisis
+- Comfortable increasing allocation if life allows
+
+✅ **Time Efficiency:**
+- System runs on <10 hours/week of active management
+- Monthly call rolling: 1 hour
+- Weekly observation: 15 min
+- Quarterly review: 2-3 hours
+- Can be maintained alongside full-time job/life
+
+✅ **Optionality Preserved:**
+- Capital available for other opportunities (real estate, business, etc.)
+- Not locked into illiquid positions
+- Can exit to 95% cash in 7 days if needed
+- Future capital deployment options open (new theses, different strategies)
+
+---
+
+**What Success Is NOT:**
+
+❌ Beating Warren Buffett's returns
+❌ Managing $100M AUM (unless that's your personal goal)
+❌ Quitting day job to trade full-time (unless you want to)
+❌ Becoming famous in finance circles
+❌ Never losing money (losses are data, not failures)
+❌ Impressing strangers on Reddit/Twitter
+❌ Being right about every thesis
+
+---
+
+#### The Ultimate Success Metric
+
+> **"In 3 years, can I re-read this Master Plan and honestly say: I followed the rules, I learned from mistakes, I preserved capital, and I protected my relationships."**
+
+If YES → Success, regardless of absolute return number.
+If NO → Failure, even if returns were high (got lucky, not disciplined).
+
+---
+
+### XIV. FINAL REALITY CHECK
+
+**Read This Before Every Quarterly Review:**
+
+> This system will not make you rich quickly.
+> 
+> Most quarters will be boring.  
+> You'll collect $300-500/month and wonder if it's worth it.
+> 
+> The covered calls might get assigned early.  
+> You'll watch stocks run another 20% without you.
+> 
+> The puts might expire worthless.  
+> You'll "lose" $15,000 and question the thesis.
+> 
+> Friends might brag about their NVDA gains.  
+> They made 80% while you made 12%.  
+> They won't mention they lost it all the next year.
+> 
+> The correction might not come.  
+> Or it might come differently than expected.  
+> Or you might be early by 18 months.
+> 
+> Sitting in 90% cash will feel stupid.  
+> Every day the market goes up.  
+> Every article says "AI will change everything."  
+> Every friend asks "Why aren't you buying?"
+> 
+> **The goal is not to be right.**  
+> **The goal is to survive being wrong.**
+> 
+> Capital preservation + discipline + learning = success.  
+> Everything else is noise.
+> 
+> If you can't accept these truths, don't deploy capital.  
+> Go back to index funds.  
+> There is no shame in that.  
+> It's a perfectly rational choice.
+> 
+> But if you deploy capital under this plan:  
+> Follow the rules.  
+> Even when uncomfortable.  
+> Even when friends are winning.  
+> Even when you feel stupid.
+> 
+> The rules exist to protect you from yourself.  
+> The rules exist to protect your relationships.  
+> The rules exist to ensure you're still standing when the cycle turns.
+> 
+> **Discipline is the strategy.**  
+> **Everything else is tactics.**
+
+---
+
+**Signature & Commitment:**
+
+I, __________________, have read this Master Trading Plan v2.0 in its entirety.
+
+I understand:
+- The thesis may be wrong
+- The timing may be off
+- The returns may disappoint
+- The process may be boring
+- The discipline may be hard
+
+I commit to:
+- Following the rules as written
+- Accepting quarterly decision cadence
+- Avoiding mid-quarter changes
+- Respecting failure tests
+- Protecting relationships over returns
+- Learning from mistakes without abandoning process
+
+I acknowledge:
+- No one forced me to do this
+- I sized risk appropriately for total loss
+- I will not blame others if this fails
+- Success = process adherence, not P&L
+
+Signed: ___________________  
+Date: ___________________
+
+**Witness (Accountability Partner, Optional):**
+
+I have read this plan and agree to hold the principal accountable to these rules.
+
+Signed: ___________________  
+Date: ___________________
+
+---
+
+## PART II: APPENDICES & TEMPLATES
+
+### APPENDIX A: Broker Setup Checklist
+
+**Pre-Deployment Requirements:**
+
+- [ ] **Brokerage Account Opened**
+  - Recommended brokers (options-friendly, low commissions):
+    - Interactive Brokers (professional-grade)
+    - TD Ameritrade/Schwab (user-friendly)
+    - Tastytrade (options-focused)
+  - Cash account OR margin account (but will never use margin)
+
+- [ ] **Options Approval Level**
+  - Minimum: Level 2 (Covered calls, long puts/calls)
+  - Apply for: Explain strategy (covered calls, cash-secured puts)
+  - May need: W-2, net worth statement, investing experience questionnaire
+
+- [ ] **Tax Lot Accounting**
+  - Set to: **Specific Identification** (also called "SpecID" or "Vs. Purchase")
+  - Not: FIFO (First In First Out)
+  - Not: Average Cost
+  - Why: Allows selective tax loss harvesting
+
+- [ ] **Data Subscriptions**
+  - Real-time quotes: May be free or $1-5/month (worth it for tight spreads)
+  - Level 2 data: Optional (see order flow), $5-20/month
+  - Options chains: Should be free with options approval
+
+- [ ] **Alert System Setup**
+  - Price alerts:
+    - MU, WDC, NEE: Crosses 200-day MA (up or down)
+    - SOX: Specific levels (e.g., break below 3,000)
+    - VIX: 20, 25, 30, 35 (escalating thresholds)
+  - News alerts:
+    - Keywords: "Micron earnings," "Western Digital guidance," "hyperscaler capex," "datacenter cancellation"
+    - Sources: Yahoo Finance, Google Finance, or broker news feed
+  - Expiration reminders:
+    - 7 days before 3rd Friday (plan call rolls)
+    - Day of expiration (confirm assignments/closes)
+
+- [ ] **Cash Settlement**
+  - Options settle T+1 (1 business day after trade)
+  - Stock settles T+2 (2 business days after trade)
+  - Ensure: Adequate cash for tax liabilities, no overdrafts
+
+- [ ] **Dividend Settings**
+  - MU, WDC, NEE may pay dividends (small)
+  - Set to: Reinvest in SGOV (or take as cash, transfer to SGOV manually)
+
+- [ ] **Account Statements**
+  - Enable: Monthly statements (review for errors)
+  - Download: Trade confirmations (for personal tracking)
+  - Tax forms: Watch for 1099-B (Feb-Mar), 1099-DIV (Feb)
+
+---
+
+### APPENDIX B: Position Tracking Template
+
+**Monthly Tracking Spreadsheet:**
+
+Use this to maintain full transparency and catch errors.
+
+**Sheet 1: Portfolio Summary**
+
+| Date | Total Value | SGOV Value | Stock Value | Options Value | Month Return | YTD Return | Notes |
+|------|-------------|------------|-------------|---------------|--------------|------------|-------|
+| Feb 15, 2025 | $60,000 | $45,000 | $12,700 | $1,800 | - | - | Initial deployment |
+| Mar 1, 2025 | | | | | | | |
+| Apr 1, 2025 | | | | | | | |
+
+**Sheet 2: Covered Call Log**
+
+| Date | Ticker | Action | Strike | Expiry | Premium | Status | Close Date | Close P/L | Notes |
+|------|--------|--------|--------|--------|---------|--------|------------|-----------|-------|
+| Feb 15 | MU | SELL_CALL | $82.50 | Mar 21 | $225 | OPEN | | | 5% OTM |
+| Mar 21 | MU | EXPIRED | $82.50 | Mar 21 | - | CLOSED | Mar 21 | +$225 | Kept premium |
+| Mar 22 | MU | SELL_CALL | $85.00 | Apr 18 | $210 | OPEN | | | Rolled, 5% OTM |
+
+**Sheet 3: Stock Positions**
+
+| Ticker | Entry Date | Shares | Entry Price | Current Price | Unrealized P/L | Dividends Received | Notes |
+|--------|------------|--------|-------------|---------------|----------------|--------------------| ------|
+| MU | Feb 15 | 115 | $73.91 | | | | Memory thesis |
+| WDC | Feb 15 | 55 | $49.09 | | | | Storage thesis |
+| NEE | Feb 15 | 20 | $75.00 | | | | Power thesis |
+
+**Sheet 4: Uncovered Calls**
+
+| Date | Ticker | Action | Strike | Expiry | Contracts | Premium Paid | Current Value | Unrealized P/L | Notes |
+|------|--------|--------|--------|--------|-----------|--------------|---------------|----------------|-------|
+| Feb 15 | NVDA | BUY_CALL | $161 | Jun 20 | 2 | $1,800 | | | 15% OTM, melt-up bet |
+
+**Sheet 5: Premium Accumulation**
+
+| Month | MU Premium | WDC Premium | NEE Premium | Total Premium | Cumulative | Reinvested to SGOV |
+|-------|------------|-------------|-------------|---------------|------------|---------------------|
+| Feb 2025 | $225 | $70 | $38 | $333 | $333 | Yes |
+| Mar 2025 | | | | | | |
+| Apr 2025 | | | | | | |
+
+**Sheet 6: Tax Tracking**
+
+| Date | Transaction | Symbol | Quantity | Proceeds | Cost Basis | Gain/Loss | Short/Long Term | Notes |
+|------|-------------|--------|----------|----------|------------|-----------|------------------|-------|
+| Mar 21 | CALL_EXPIRE | MU | 1 | $225 | $0 | +$225 | SHORT | Premium income |
+| | | | | | | | | |
+
+---
+
+### APPENDIX C: Signal Tracker Spreadsheet
+
+**Signal Status Dashboard:**
+
+Use this for weekly 15-min check-ins and monthly reviews.
+
+| Signal # | Category | Signal Name | Current Status | Last Check Date | Days Active | Persistence Req | Trigger Threshold | Notes |
+|----------|----------|-------------|----------------|-----------------|-------------|-----------------|-------------------|-------|
+| 1.1 | Fundamentals | MU/WDC Margin Compression | INACTIVE | Mar 1 | 0 | 2 quarters | >200bps decline | Next earnings: Apr 15 |
+| 1.2 | Fundamentals | Revenue Guidance Cuts | INACTIVE | Mar 1 | 0 | 30 days | 2+ companies >5% | Watching Q1 guidance |
+| 1.3 | Fundamentals | Inventory Builds (DIO) | INACTIVE | Mar 1 | 0 | 2 quarters | >15% YoY | Check balance sheets quarterly |
+| 1.4 | Fundamentals | AI Company Earnings Misses | INACTIVE | Mar 1 | 0 | 30 days | 2+ miss w/ AI cited | Next mega-cap earnings: Apr |
+| 1.5 | Fundamentals | Enterprise Cancellations | INACTIVE | Mar 1 | 0 | 30 days | 2+ >$10M ARR | Monitor news daily |
+| 2.1 | Technical | MU 200-Day MA Break | INACTIVE | Mar 1 | 0 | 14 days | Close below + volume | MU 200DMA: $68.50 |
+| 2.2 | Technical | SOX Trend Reversal | INACTIVE | Mar 1 | 0 | 21 days | Lower highs/lows | SOX currently uptrending |
+| 2.3 | Technical | DLR/EQIX Breakdown | INACTIVE | Mar 1 | 0 | 14 days | Both <200DMA | Monitor weekly |
+| 2.4 | Technical | VIX Sustained >25 | INACTIVE | Mar 1 | 0 | 14 days | VIX >25 | Current VIX: 16.5 |
+| 3.1 | Credit/Macro | IG Spread Widening | INACTIVE | Mar 1 | 0 | 21 days | +50bps from lows | FRED: ICE BofA Index |
+| 3.2 | Credit/Macro | HY Spread Widening | INACTIVE | Mar 1 | 0 | 21 days | +100bps from lows | FRED: ICE BofA HY |
+| 3.3 | Credit/Macro | Fed Cuts + Equities Down | INACTIVE | Mar 1 | 0 | 30 days | Cut + SPY -5% | Next FOMC: Mar 19 |
+| 3.4 | Credit/Macro | Yield Curve Steepening | INACTIVE | Mar 1 | 0 | 30 days | 10Y-2Y +75bps | Currently: +20bps |
+| 4.1 | Capex/Pricing | Hyperscaler Capex Strain | INACTIVE | Mar 1 | 0 | 2 quarters | 2+ meet formula | Q1 earnings coming |
+| 4.2 | Capex/Pricing | Capex Guidance Cuts | INACTIVE | Mar 1 | 0 | 30 days | 2+ cut >10% | Annual guidance Feb-Mar |
+| 4.3 | Capex/Pricing | Datacenter Utilization Miss | INACTIVE | Mar 1 | 0 | 2 quarters | <85% or decel >500bps | DLR/EQIX earnings quarterly |
+| 4.4 | Capex/Pricing | DRAM Spot Decline | INACTIVE | Mar 1 | 0 | 21 days | -15% from 90D high | 90D high: $3.20, current: $3.10 |
+| 4.5 | Capex/Pricing | NAND Spot Decline | INACTIVE | Mar 1 | 0 | 21 days | -15% from 90D high | 90D high: $2.80, current: $2.75 |
+| 5.1 | Confidence | AI Product Failures | INACTIVE | Mar 1 | 0 | 30 days | 2+ in 30 days | Mainstream news scan |
+| 5.2 | Confidence | Analyst Downgrade Cluster | INACTIVE | Mar 1 | 0 | 30 days | 3+ cite demand | Monitor sell-side research |
+| 5.3 | Confidence | Regulatory Actions | INACTIVE | Mar 1 | 0 | 30 days | >$1B impacted | EU AI Act, US EOs |
+| 6.1 | Power | Datacenter Power Utilization Miss | INACTIVE | Mar 1 | 0 | 2 quarters | <70% or -15% demand | Utility earnings |
+| 6.2 |
